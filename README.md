@@ -5,7 +5,7 @@ Management is the gateway (sticky routing + rate limiting), and the two FastAPI
 instances run as separate Azure Container Apps pulling private images from Azure
 Container Registry. Everything is provisioned with Terraform in `infra/`.
 
-For deploy and test instructions, see **[DEPLOYMENT_&_TEST__GUIDE.md](DEPLOYMENT_&_TEST_GUIDE.md)**.
+For deploy and test instructions, see **[DEPLOYMENT_&_TEST_GUIDE.md](DEPLOYMENT_&_TEST_GUIDE.md)**.
 
 ## Architecture
 
@@ -70,8 +70,8 @@ intentionally left out of this evaluation build.
 - **Terraform** for repeatable, reviewable infrastructure.
 - **Resource-group budget alert** — APIM Developer_1 bills continuously while
   provisioned (~$50/month). A budget alert (`azurerm_consumption_budget_resource_group`)
-  emails at 80% actual and 100% forecasted spend so free credit is not silently
-  exceeded. Configure `budget_contact_emails` in `terraform.tfvars`.
+  emails at 20% and 50% actual spend and 100% forecasted spend so free credit is
+  not silently exceeded. Configure `budget_contact_emails` in `terraform.tfvars`.
 
 ## Assignment requirement mapping
 

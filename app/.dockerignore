@@ -1,0 +1,12 @@
+# Build context is this app/ directory (see DEPLOYMENT_&_TEST_GUIDE.md).
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+env/
+.env
+.dockerignore
+Dockerfile

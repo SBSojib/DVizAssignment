@@ -77,9 +77,9 @@ variable "tags" {
 }
 
 variable "monthly_budget_amount" {
-  description = "Monthly cost budget (in the subscription's billing currency) for this resource group. Notifications fire at 80% actual and 100% forecasted spend so you never silently exceed the free credit."
+  description = "Monthly cost budget (in the subscription's billing currency) for this resource group. Notifications fire at 20% and 50% actual spend and 100% forecasted spend so you never silently exceed the free credit."
   type        = number
-  default     = 10
+  default     = 60
 }
 
 variable "budget_contact_emails" {
