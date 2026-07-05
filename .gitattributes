@@ -1,0 +1,4 @@
+# Keep text files consistent as LF.
+*.py text eol=lf
+Dockerfile text eol=lf
+*.tf text eol=lf

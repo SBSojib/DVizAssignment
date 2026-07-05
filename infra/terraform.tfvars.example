@@ -1,0 +1,36 @@
+# Copy to terraform.tfvars and adjust as needed.
+project_name = "dviz-assignment"
+environment  = "dev"
+location     = "southeastasia"
+
+# Tag of the dviz-fastapi-app image that must be pushed to the provisioned ACR
+# (ACR login server is a terraform output) before the Container Apps can start.
+image_tag = "v1"
+
+# API Management SKU. Developer_1 supports the required rate-limit-by-key policy
+# and is suitable for evaluation. NOTE: Developer tier bills continuously while
+# provisioned — run `terraform destroy` when done.
+apim_sku_name = "Developer_1"
+
+# Required by Azure for the APIM instance.
+apim_publisher_name  = "Dviz Assignment"
+apim_publisher_email = "admin@example.com"
+
+# Cost guardrail: a resource-group budget alert is created automatically.
+# Set at least one real inbox so you actually receive the alerts, and adjust
+# the monthly amount to sit comfortably under the free credit.
+monthly_budget_amount = 60
+budget_contact_emails = ["your-name@example.com"]
+# budget_start_date   = "2026-07-01T00:00:00Z"  # first of a month, RFC3339
+# budget_end_date     = "2035-12-01T00:00:00Z"
+
+# Optional overrides (defaults shown):
+# app_port     = 8000
+# min_replicas = 1
+# max_replicas = 1
+# app_cpu      = 0.25
+# app_memory   = "0.5Gi"
+
+tags = {
+  owner = "your-name"
+}
